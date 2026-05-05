@@ -2,6 +2,7 @@ package ma.amine.ebankingbackend.model;
 
 import java.time.LocalDateTime;
 
+import ma.amine.ebankingbackend.model.enums.OperationType;
 import org.springframework.data.annotation.CreatedDate;
 
 import jakarta.persistence.Entity;

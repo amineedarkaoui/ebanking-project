@@ -2,6 +2,7 @@ package ma.amine.ebankingbackend.model;
 
 import java.time.LocalDateTime;
 
+import ma.amine.ebankingbackend.model.enums.AccountStatus;
 import org.springframework.data.annotation.CreatedDate;
 
 import jakarta.persistence.DiscriminatorColumn;
@@ -17,10 +18,9 @@ import jakarta.persistence.InheritanceType;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import lombok.AllArgsConstructor;
-import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-import lombok.experimental.SuperBuilder;
+
 
 @Entity
 @Inheritance(strategy = InheritanceType.SINGLE_TABLE)

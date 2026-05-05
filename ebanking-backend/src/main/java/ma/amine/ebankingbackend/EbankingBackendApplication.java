@@ -7,7 +7,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.Bean;
 
-import ma.amine.ebankingbackend.model.AccountStatus;
+import ma.amine.ebankingbackend.model.enums.AccountStatus;
 import ma.amine.ebankingbackend.model.CurrentAccount;
 import ma.amine.ebankingbackend.model.Customer;
 import ma.amine.ebankingbackend.repository.BankAccountRepository;
